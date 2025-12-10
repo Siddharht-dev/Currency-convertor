@@ -1,0 +1,115 @@
+body{
+    padding: 0;
+    margin: 0;
+    background-color: rgb(253, 253, 253);
+}
+
+h2{
+    background-color: rgb(184, 96, 184);
+    text-align: center;
+    padding: 20px 0;
+    font-size: 40px;
+    font-family: sans-serif;
+    font-weight: 600;
+}
+
+.body{
+    margin-top: 50px;
+    text-align: center;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0 50px;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding: 0 20px;
+}
+
+
+.body .enter{
+    margin-bottom: 30px;
+}
+
+.body .enter h3{
+    font-size: 30px;
+    font-family: sans-serif;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.body .enter span{
+    font-size: 20px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.body > span{
+    display: block;
+    font-size: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+
+
+.choose span{
+    display: block;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.choose select, .choose button{
+    cursor: pointer;
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+
+.choose button{
+    background-color: rgb(184, 96, 184);
+    border: none;
+    margin-left: 30px;
+}
+
+.choose button:hover{
+    cursor: pointer;
+    background-color: rgb(136, 21, 136);
+    transition: 0.1s;
+    -webkit-transition: 0.1s;
+    -moz-transition: 0.1s;
+    -ms-transition: 0.1s;
+    -o-transition: 0.1s;
+}
+
+#input{
+    padding: 20px;
+    font-size: 20px;
+    box-sizing: border-box;
+}
+
+.body .output{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    width: 200px;
+    height: 80px;
+    border: 1px solid black;
+    margin: 0 auto;
+    font-size: 20px;
+}
+
+
+
+
+
+
+
+
+
